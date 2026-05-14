@@ -1,0 +1,42 @@
+=== HOTEL RESERVATION SYSTEM - TEST CASES ===
+Team 04 | Batch 44 | Section K1
+
+=== Tested by Ahsan Habib Adib (251-35-528) ===
+1. Admin Authentication Test
+   - Input: Username='admin', Password='admin123'
+   - Expected: Successful admin login
+   - Result: ✓ PASS
+   
+2. Room Management Test
+   - Test: Add Room 104, Update price, Delete room
+   - Expected: All operations successful
+   - Result: ✓ PASS
+
+=== Tested by Asif Ahmed (251-35-552) ===
+1. Guest Registration Test
+   - Input: Valid guest details
+   - Expected: Registration with Guest ID
+   - Result: ✓ PASS
+   
+2. Booking Workflow Test
+   - Test: Search → Book → View → Cancel
+   - Expected: Complete flow working
+   - Result: ✓ PASS
+
+=== Tested by Tasfe Alam (251-35-407) ===
+1. Billing System Test
+   - Test: Check-out and invoice generation
+   - Expected: Correct invoice with tax
+   - Result: ✓ PASS
+   
+2. Reporting Test
+   - Test: Generate system reports
+   - Expected: Accurate statistics
+   - Result: ✓ PASS
+
+=== SYSTEM VALIDATION ===
+✓ All 16 functional requirements implemented
+✓ Non-functional requirements satisfied
+✓ Data persistence verified
+✓ Error handling working
+✓ Ready for final submission
